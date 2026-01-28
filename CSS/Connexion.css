@@ -1,0 +1,80 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.login-container {
+  margin-top: 6%;
+  background-color: white;
+  padding: 4% 6%; 
+  border-radius: 5px;
+  border: 2px solid #b85c3c;
+  box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.1);
+  
+}
+
+.login-container h1 {
+  margin-bottom: 40px;
+  text-align: center;
+  font-family: 'Trebuchet MS', sans-serif;
+  font-size: 40px;
+  margin-top: 5%;
+}
+
+.form-group {
+  margin-bottom: 40px; 
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 15px; 
+  text-align: left; 
+  font-family: 'Trebuchet MS', sans-serif;
+  font-size: 18px; 
+}
+
+.form-group input {
+  display: block;
+  width: 100%; 
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.button-container {
+  text-align: center;
+  margin-top: 30px; 
+}
+
+.button-link {
+  display: inline-block;
+  margin-right: 20px; 
+}
+
+.btn1, .btn2 {
+  width: 200px;
+  padding: 12px 24px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.btn1 {
+  background-color: #ec915f; 
+  color: white;
+}
+
+.btn2 {
+  background-color: #ec915f; 
+  color: white;
+}
+
+.btn1:hover, .btn2:hover {
+  opacity: 0.9; 
+}

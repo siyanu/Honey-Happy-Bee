@@ -1,0 +1,85 @@
+h1 {
+  text-align: center;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 75px;
+  margin-top: 5%;
+}
+
+.button{
+  display: inline-flex;
+  margin-top: 3%;
+}
+
+.deco{
+  display: flex;
+  justify-content: right;
+  align-items: right;
+}
+
+.resu{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 3%;
+  position: absolute;
+  top: 5%;
+}
+
+.principale{
+  position: absolute;
+  top: 0%;
+  right: 0%;
+}
+
+.btn{
+  margin-top: 5%;
+  display: flex;
+  justify-content: right;
+  align-items: right;
+  margin-right: 3%;
+}
+
+.btn2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2%;
+}
+
+.ruche{
+  margin-left: 10%;
+  margin-top: 6%;
+  margin-right: 10%;
+  padding: 1%;
+  display: flex;
+  background-color: white;
+  border: 2px solid #ec915f;
+  border-radius: 10px;
+}
+
+h2{
+  margin-left: 2%;
+  margin-top: 3.75%;
+  margin-right: 2%;
+}
+
+.donnee{
+  display: inline;
+  margin-left: 4%;
+}
+
+.humidite{
+  padding-top: 0.5%;
+}
+
+.paragraphe{
+  margin-left: 100px;
+  margin-top: 2.5%;
+  display: inline;
+}
+
+.btnA{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
